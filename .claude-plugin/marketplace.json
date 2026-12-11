@@ -1,0 +1,13 @@
+{
+  "name": "lintel",
+  "description": "Lintel's plugins for Claude Code.",
+  "owner": { "name": "Lintel", "email": "hello@heylintel.com" },
+  "plugins": [
+    {
+      "name": "lintel",
+      "source": "./lintel",
+      "description": "Fix the issues in a Lintel accessibility report in your own code: find the template, draft the change for your approval, then re-check the page.",
+      "category": "development"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "lintel",
+  "version": "0.1.0",
+  "description": "Fix the issues in a Lintel accessibility report in your own code: find the template, draft the change for your approval, then re-check the page.",
+  "author": { "name": "Lintel", "url": "https://heylintel.com" },
+  "homepage": "https://heylintel.com"
+}
